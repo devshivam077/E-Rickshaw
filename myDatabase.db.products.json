@@ -1,0 +1,81 @@
+[{
+  "_id": {
+    "$oid": "69240599300ed208f863b116"
+  },
+  "name": "Electric Rickshaw DX",
+  "brand": "GreenTech",
+  "model": "GT-DX 2024",
+  "battery": "120Ah Lithium",
+  "motorPower": "1200W",
+  "range": "120 km",
+  "price": 145000,
+  "colors": [
+    "Red",
+    "Blue",
+    "Yellow"
+  ],
+  "status": "available",
+  "createdAt": {
+    "$date": "2025-11-24T07:13:29.494Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69240599300ed208f863b117"
+  },
+  "name": "EcoRide Ultra",
+  "brand": "Eco Motors",
+  "model": "ECO-U 2024",
+  "battery": "140Ah Lead Acid",
+  "motorPower": "1000W",
+  "range": "110 km",
+  "price": 135000,
+  "colors": [
+    "Green",
+    "Black"
+  ],
+  "status": "available",
+  "createdAt": {
+    "$date": "2025-11-24T07:13:29.494Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69240599300ed208f863b118"
+  },
+  "name": "E-Raja Prime",
+  "brand": "Raja Electric",
+  "model": "RE-Prime",
+  "battery": "150Ah Lithium",
+  "motorPower": "1500W",
+  "range": "130 km",
+  "price": 160000,
+  "colors": [
+    "White",
+    "Blue"
+  ],
+  "status": "available",
+  "createdAt": {
+    "$date": "2025-11-24T07:13:29.494Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69240599300ed208f863b119"
+  },
+  "name": "VoltMaster Pro",
+  "brand": "VoltX",
+  "model": "VX-Pro",
+  "battery": "160Ah GEL",
+  "motorPower": "1300W",
+  "range": "125 km",
+  "price": 155000,
+  "colors": [
+    "Red",
+    "Black"
+  ],
+  "status": "available",
+  "createdAt": {
+    "$date": "2025-11-24T07:13:29.494Z"
+  }
+}]
